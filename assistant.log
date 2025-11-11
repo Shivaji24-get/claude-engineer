@@ -1,0 +1,197 @@
+2025-05-24 16:29:36,505 - assistant_openrouter - INFO - Initialized OpenRouter client with model: mistralai/mistral-7b-instruct
+2025-05-24 16:29:36,512 - __main__ - INFO - Successfully initialized OpenRouter assistant
+2025-05-24 16:29:36,512 - __main__ - INFO - Starting Flask application
+2025-05-24 16:29:36,557 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.0.102:5001
+2025-05-24 16:29:36,557 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-05-24 16:29:36,557 - werkzeug - INFO -  * Restarting with stat
+2025-05-24 16:29:38,463 - assistant_openrouter - INFO - Initialized OpenRouter client with model: mistralai/mistral-7b-instruct
+2025-05-24 16:29:38,469 - __main__ - INFO - Successfully initialized OpenRouter assistant
+2025-05-24 16:29:38,473 - __main__ - INFO - Starting Flask application
+2025-05-24 16:29:38,496 - werkzeug - WARNING -  * Debugger is active!
+2025-05-24 16:29:38,503 - werkzeug - INFO -  * Debugger PIN: 430-573-042
+2025-05-24 16:29:44,772 - __main__ - INFO - Rendering home page
+2025-05-24 16:29:44,793 - werkzeug - INFO - 192.168.0.102 - - [24/May/2025 16:29:44] "GET / HTTP/1.1" 200 -
+2025-05-24 16:29:44,964 - werkzeug - INFO - 192.168.0.102 - - [24/May/2025 16:29:44] "GET /static/css/style.css HTTP/1.1" 200 -
+2025-05-24 16:29:44,981 - werkzeug - INFO - 192.168.0.102 - - [24/May/2025 16:29:44] "GET /static/js/chat.js HTTP/1.1" 200 -
+2025-05-24 16:29:45,627 - __main__ - INFO - Resetting conversation history
+2025-05-24 16:29:45,632 - werkzeug - INFO - 192.168.0.102 - - [24/May/2025 16:29:45] "POST /reset HTTP/1.1" 200 -
+2025-05-24 16:29:45,639 - werkzeug - INFO - 192.168.0.102 - - [24/May/2025 16:29:45] "[33mGET /favicon.ico HTTP/1.1[0m" 404 -
+2025-05-24 16:29:54,155 - werkzeug - INFO - 192.168.0.102 - - [24/May/2025 16:29:54] "[35m[1mPOST /chat HTTP/1.1[0m" 500 -
+2025-05-24 16:30:45,936 - assistant_openrouter - INFO - Initialized OpenRouter client with model: mistralai/mistral-7b-instruct
+2025-05-24 16:30:45,937 - __main__ - INFO - Successfully initialized OpenRouter assistant
+2025-05-24 16:30:45,942 - __main__ - INFO - Starting Flask application
+2025-05-24 16:30:45,982 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.0.102:5001
+2025-05-24 16:30:45,982 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-05-24 16:30:45,987 - werkzeug - INFO -  * Restarting with stat
+2025-05-24 16:30:47,889 - assistant_openrouter - INFO - Initialized OpenRouter client with model: mistralai/mistral-7b-instruct
+2025-05-24 16:30:47,894 - __main__ - INFO - Successfully initialized OpenRouter assistant
+2025-05-24 16:30:47,897 - __main__ - INFO - Starting Flask application
+2025-05-24 16:30:47,921 - werkzeug - WARNING -  * Debugger is active!
+2025-05-24 16:30:47,922 - werkzeug - INFO -  * Debugger PIN: 430-573-042
+2025-05-24 16:30:52,634 - __main__ - INFO - Rendering home page
+2025-05-24 16:30:52,651 - werkzeug - INFO - 192.168.0.102 - - [24/May/2025 16:30:52] "GET / HTTP/1.1" 200 -
+2025-05-24 16:30:52,850 - werkzeug - INFO - 192.168.0.102 - - [24/May/2025 16:30:52] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-05-24 16:30:52,949 - werkzeug - INFO - 192.168.0.102 - - [24/May/2025 16:30:52] "[36mGET /static/js/chat.js HTTP/1.1[0m" 304 -
+2025-05-24 16:30:53,132 - __main__ - INFO - Resetting conversation history
+2025-05-24 16:30:53,132 - werkzeug - INFO - 192.168.0.102 - - [24/May/2025 16:30:53] "POST /reset HTTP/1.1" 200 -
+2025-05-24 16:31:01,920 - __main__ - INFO - Received chat request
+2025-05-24 16:31:01,921 - __main__ - INFO - Processing message: Hello
+2025-05-24 16:31:01,921 - assistant_openrouter - INFO - Processing message: Hello...
+2025-05-24 16:31:10,046 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-05-24 16:31:10,632 - assistant_openrouter - INFO - Successfully generated response
+2025-05-24 16:31:10,632 - __main__ - INFO - Successfully generated response
+2025-05-24 16:31:10,632 - werkzeug - INFO - 192.168.0.102 - - [24/May/2025 16:31:10] "POST /chat HTTP/1.1" 200 -
+2025-05-24 16:31:32,925 - __main__ - INFO - Received chat request
+2025-05-24 16:31:32,926 - __main__ - INFO - Processing message: write PLSQL function
+2025-05-24 16:31:32,926 - assistant_openrouter - INFO - Processing message: write PLSQL function...
+2025-05-24 16:31:32,928 - openai._base_client - INFO - Retrying request to /chat/completions in 0.387468 seconds
+2025-05-24 16:31:35,328 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-05-24 16:31:36,513 - assistant_openrouter - INFO - Successfully generated response
+2025-05-24 16:31:36,513 - __main__ - INFO - Successfully generated response
+2025-05-24 16:31:36,513 - werkzeug - INFO - 192.168.0.102 - - [24/May/2025 16:31:36] "POST /chat HTTP/1.1" 200 -
+2025-05-24 16:32:13,580 - __main__ - INFO - Rendering home page
+2025-05-24 16:32:13,584 - werkzeug - INFO - 127.0.0.1 - - [24/May/2025 16:32:13] "GET / HTTP/1.1" 200 -
+2025-05-24 16:32:13,645 - werkzeug - INFO - 127.0.0.1 - - [24/May/2025 16:32:13] "[36mGET /static/js/chat.js HTTP/1.1[0m" 304 -
+2025-05-24 16:32:13,646 - werkzeug - INFO - 127.0.0.1 - - [24/May/2025 16:32:13] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-05-24 16:32:14,117 - __main__ - INFO - Resetting conversation history
+2025-05-24 16:32:14,117 - werkzeug - INFO - 127.0.0.1 - - [24/May/2025 16:32:14] "POST /reset HTTP/1.1" 200 -
+2025-05-24 16:33:03,526 - werkzeug - INFO -  * Detected change in 'D:\\VS_Studio\\claude-engineer\\app.py', reloading
+2025-05-24 16:33:03,704 - werkzeug - INFO -  * Restarting with stat
+2025-05-24 16:33:05,600 - assistant_openrouter - INFO - Initialized OpenRouter client with model: mistralai/mistral-7b-instruct
+2025-05-24 16:33:05,604 - __main__ - INFO - Successfully initialized OpenRouter assistant
+2025-05-24 16:33:05,607 - __main__ - INFO - Starting Flask application
+2025-05-24 16:33:05,635 - werkzeug - WARNING -  * Debugger is active!
+2025-05-24 16:33:05,637 - werkzeug - INFO -  * Debugger PIN: 430-573-042
+2025-05-24 16:33:13,189 - werkzeug - INFO -  * Detected change in 'D:\\VS_Studio\\claude-engineer\\app.py', reloading
+2025-05-24 16:33:13,435 - werkzeug - INFO -  * Restarting with stat
+2025-05-24 16:33:48,882 - assistant_openrouter - INFO - Initialized OpenRouter client with model: mistralai/mistral-7b-instruct
+2025-05-24 16:33:48,887 - __main__ - INFO - Successfully initialized OpenRouter assistant
+2025-05-24 16:33:48,893 - __main__ - INFO - Starting Flask application
+2025-05-24 16:33:48,935 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.0.102:5001
+2025-05-24 16:33:48,935 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-05-24 16:33:48,937 - werkzeug - INFO -  * Restarting with stat
+2025-05-24 16:33:50,647 - assistant_openrouter - INFO - Initialized OpenRouter client with model: mistralai/mistral-7b-instruct
+2025-05-24 16:33:50,654 - __main__ - INFO - Successfully initialized OpenRouter assistant
+2025-05-24 16:33:50,657 - __main__ - INFO - Starting Flask application
+2025-05-24 16:33:50,681 - werkzeug - WARNING -  * Debugger is active!
+2025-05-24 16:33:50,686 - werkzeug - INFO -  * Debugger PIN: 430-573-042
+2025-05-24 16:33:56,072 - __main__ - INFO - Rendering home page
+2025-05-24 16:33:56,081 - werkzeug - INFO - 192.168.0.102 - - [24/May/2025 16:33:56] "GET / HTTP/1.1" 200 -
+2025-05-24 16:33:56,165 - werkzeug - INFO - 192.168.0.102 - - [24/May/2025 16:33:56] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-05-24 16:33:56,184 - werkzeug - INFO - 192.168.0.102 - - [24/May/2025 16:33:56] "[36mGET /static/js/chat.js HTTP/1.1[0m" 304 -
+2025-05-24 16:33:56,249 - __main__ - INFO - Resetting conversation history
+2025-05-24 16:33:56,250 - werkzeug - INFO - 192.168.0.102 - - [24/May/2025 16:33:56] "POST /reset HTTP/1.1" 200 -
+2025-05-24 16:33:58,479 - __main__ - INFO - Rendering home page
+2025-05-24 16:33:58,480 - werkzeug - INFO - 127.0.0.1 - - [24/May/2025 16:33:58] "GET / HTTP/1.1" 200 -
+2025-05-24 16:33:58,503 - werkzeug - INFO - 127.0.0.1 - - [24/May/2025 16:33:58] "[36mGET /static/js/chat.js HTTP/1.1[0m" 304 -
+2025-05-24 16:33:58,505 - werkzeug - INFO - 127.0.0.1 - - [24/May/2025 16:33:58] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-05-24 16:33:58,604 - __main__ - INFO - Resetting conversation history
+2025-05-24 16:33:58,604 - werkzeug - INFO - 127.0.0.1 - - [24/May/2025 16:33:58] "POST /reset HTTP/1.1" 200 -
+2025-05-24 16:34:06,593 - __main__ - INFO - Received chat request
+2025-05-24 16:34:06,593 - __main__ - INFO - Processing message: Hello
+2025-05-24 16:34:06,597 - assistant_openrouter - INFO - Processing message: Hello...
+2025-05-24 16:34:10,680 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-05-24 16:34:11,289 - assistant_openrouter - INFO - Successfully generated response
+2025-05-24 16:34:11,293 - __main__ - INFO - Successfully generated response
+2025-05-24 16:34:11,295 - werkzeug - INFO - 192.168.0.102 - - [24/May/2025 16:34:11] "POST /chat HTTP/1.1" 200 -
+2025-05-24 16:34:23,439 - __main__ - INFO - Received chat request
+2025-05-24 16:34:23,443 - __main__ - INFO - Processing message: write PLSQL procedure?
+2025-05-24 16:34:23,443 - assistant_openrouter - INFO - Processing message: write PLSQL procedure?...
+2025-05-24 16:34:23,445 - openai._base_client - INFO - Retrying request to /chat/completions in 0.393095 seconds
+2025-05-24 16:34:25,909 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-05-24 16:34:28,903 - assistant_openrouter - INFO - Successfully generated response
+2025-05-24 16:34:28,904 - __main__ - INFO - Successfully generated response
+2025-05-24 16:34:28,905 - werkzeug - INFO - 192.168.0.102 - - [24/May/2025 16:34:28] "POST /chat HTTP/1.1" 200 -
+2025-05-24 16:35:49,469 - __main__ - INFO - Received chat request
+2025-05-24 16:35:49,471 - __main__ - INFO - Processing message: PLSQL procedure
+2025-05-24 16:35:49,471 - assistant_openrouter - INFO - Processing message: PLSQL procedure...
+2025-05-24 16:35:49,475 - openai._base_client - INFO - Retrying request to /chat/completions in 0.450343 seconds
+2025-05-24 16:35:51,777 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-05-24 16:35:55,122 - assistant_openrouter - INFO - Successfully generated response
+2025-05-24 16:35:55,122 - __main__ - INFO - Successfully generated response
+2025-05-24 16:35:55,127 - werkzeug - INFO - 127.0.0.1 - - [24/May/2025 16:35:55] "POST /chat HTTP/1.1" 200 -
+2025-05-24 16:38:35,037 - werkzeug - INFO -  * Detected change in 'D:\\VS_Studio\\claude-engineer\\assistant_openrouter.py', reloading
+2025-05-24 16:38:35,377 - werkzeug - INFO -  * Restarting with stat
+2025-05-24 16:38:37,548 - assistant_openrouter - INFO - Initialized OpenRouter client with model: mistralai/mistral-7b-instruct
+2025-05-24 16:38:37,552 - __main__ - INFO - Successfully initialized OpenRouter assistant
+2025-05-24 16:38:37,555 - __main__ - INFO - Starting Flask application
+2025-05-24 16:38:37,576 - werkzeug - WARNING -  * Debugger is active!
+2025-05-24 16:38:37,578 - werkzeug - INFO -  * Debugger PIN: 430-573-042
+2025-05-24 16:38:46,320 - werkzeug - INFO -  * Detected change in 'D:\\VS_Studio\\claude-engineer\\app.py', reloading
+2025-05-24 16:38:46,505 - werkzeug - INFO -  * Restarting with stat
+2025-05-24 16:38:48,613 - assistant_openrouter - INFO - Initialized OpenRouter client with model: mistralai/mistral-7b-instruct
+2025-05-24 16:38:48,613 - __main__ - INFO - Successfully initialized OpenRouter assistant
+2025-05-24 16:38:48,621 - __main__ - INFO - Starting Flask application
+2025-05-24 16:38:48,650 - werkzeug - WARNING -  * Debugger is active!
+2025-05-24 16:38:48,655 - werkzeug - INFO -  * Debugger PIN: 430-573-042
+2025-05-24 16:40:17,305 - assistant_openrouter - INFO - Initialized OpenRouter client with model: mistralai/mistral-7b-instruct
+2025-05-24 16:40:17,309 - __main__ - INFO - Successfully initialized OpenRouter assistant
+2025-05-24 16:40:17,312 - __main__ - INFO - Starting Flask application
+2025-05-24 16:40:17,362 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.0.102:5001
+2025-05-24 16:40:17,362 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-05-24 16:40:17,365 - werkzeug - INFO -  * Restarting with stat
+2025-05-24 16:40:19,098 - assistant_openrouter - INFO - Initialized OpenRouter client with model: mistralai/mistral-7b-instruct
+2025-05-24 16:40:19,102 - __main__ - INFO - Successfully initialized OpenRouter assistant
+2025-05-24 16:40:19,105 - __main__ - INFO - Starting Flask application
+2025-05-24 16:40:19,127 - werkzeug - WARNING -  * Debugger is active!
+2025-05-24 16:40:19,131 - werkzeug - INFO -  * Debugger PIN: 430-573-042
+2025-05-24 16:40:22,612 - __main__ - INFO - Rendering home page
+2025-05-24 16:40:22,635 - werkzeug - INFO - 192.168.0.102 - - [24/May/2025 16:40:22] "GET / HTTP/1.1" 200 -
+2025-05-24 16:40:22,834 - werkzeug - INFO - 192.168.0.102 - - [24/May/2025 16:40:22] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-05-24 16:40:22,854 - werkzeug - INFO - 192.168.0.102 - - [24/May/2025 16:40:22] "GET /static/js/chat.js HTTP/1.1" 200 -
+2025-05-24 16:40:23,006 - __main__ - INFO - Resetting conversation history
+2025-05-24 16:40:23,008 - werkzeug - INFO - 192.168.0.102 - - [24/May/2025 16:40:23] "POST /reset HTTP/1.1" 200 -
+2025-05-24 16:40:39,935 - __main__ - INFO - Received chat request
+2025-05-24 16:40:39,937 - __main__ - INFO - Processing message: write PLSQL procedure?
+2025-05-24 16:40:39,939 - assistant_openrouter - INFO - Processing message: write PLSQL procedure?...
+2025-05-24 16:40:42,882 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-05-24 16:40:45,777 - assistant_openrouter - INFO - Successfully generated response. Tokens used: 440
+2025-05-24 16:40:45,777 - __main__ - INFO - Successfully generated response. Tokens used: 440/200000
+2025-05-24 16:40:45,782 - werkzeug - INFO - 192.168.0.102 - - [24/May/2025 16:40:45] "POST /chat HTTP/1.1" 200 -
+2025-05-24 16:43:02,764 - assistant_openrouter - INFO - Initialized OpenRouter client with model: mistralai/mistral-7b-instruct
+2025-05-24 16:43:02,764 - __main__ - INFO - Successfully initialized OpenRouter assistant
+2025-05-24 16:43:02,772 - __main__ - INFO - Starting Flask application
+2025-05-24 16:43:02,812 - werkzeug - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.0.102:5001
+2025-05-24 16:43:02,812 - werkzeug - INFO - [33mPress CTRL+C to quit[0m
+2025-05-24 16:43:02,812 - werkzeug - INFO -  * Restarting with stat
+2025-05-24 16:43:04,659 - assistant_openrouter - INFO - Initialized OpenRouter client with model: mistralai/mistral-7b-instruct
+2025-05-24 16:43:04,664 - __main__ - INFO - Successfully initialized OpenRouter assistant
+2025-05-24 16:43:04,666 - __main__ - INFO - Starting Flask application
+2025-05-24 16:43:04,690 - werkzeug - WARNING -  * Debugger is active!
+2025-05-24 16:43:04,698 - werkzeug - INFO -  * Debugger PIN: 430-573-042
+2025-05-24 16:43:08,124 - __main__ - INFO - Rendering home page
+2025-05-24 16:43:08,140 - werkzeug - INFO - 192.168.0.102 - - [24/May/2025 16:43:08] "GET / HTTP/1.1" 200 -
+2025-05-24 16:43:08,284 - werkzeug - INFO - 192.168.0.102 - - [24/May/2025 16:43:08] "[36mGET /static/css/style.css HTTP/1.1[0m" 304 -
+2025-05-24 16:43:08,349 - werkzeug - INFO - 192.168.0.102 - - [24/May/2025 16:43:08] "GET /static/js/chat.js HTTP/1.1" 200 -
+2025-05-24 16:43:08,463 - __main__ - INFO - Resetting conversation history
+2025-05-24 16:43:08,464 - werkzeug - INFO - 192.168.0.102 - - [24/May/2025 16:43:08] "POST /reset HTTP/1.1" 200 -
+2025-05-24 16:43:24,556 - __main__ - INFO - Received chat request
+2025-05-24 16:43:24,556 - __main__ - INFO - Processing message: write PLSQL package?
+2025-05-24 16:43:24,556 - assistant_openrouter - INFO - Processing message: write PLSQL package?...
+2025-05-24 16:43:27,452 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-05-24 16:43:34,811 - assistant_openrouter - INFO - Successfully generated response. Tokens used: 658
+2025-05-24 16:43:34,811 - __main__ - INFO - Successfully generated response. Tokens used: 658/200000
+2025-05-24 16:43:34,815 - werkzeug - INFO - 192.168.0.102 - - [24/May/2025 16:43:34] "POST /chat HTTP/1.1" 200 -
+2025-05-24 16:44:01,977 - __main__ - INFO - Received chat request
+2025-05-24 16:44:01,977 - __main__ - INFO - Processing message: what artificial intelligence
+2025-05-24 16:44:01,977 - assistant_openrouter - INFO - Processing message: what artificial intelligence...
+2025-05-24 16:44:01,981 - openai._base_client - INFO - Retrying request to /chat/completions in 0.460974 seconds
+2025-05-24 16:44:04,937 - httpx - INFO - HTTP Request: POST https://openrouter.ai/api/v1/chat/completions "HTTP/1.1 200 OK"
+2025-05-24 16:44:06,634 - assistant_openrouter - INFO - Successfully generated response. Tokens used: 1573
+2025-05-24 16:44:06,635 - __main__ - INFO - Successfully generated response. Tokens used: 1573/200000
+2025-05-24 16:44:06,635 - werkzeug - INFO - 192.168.0.102 - - [24/May/2025 16:44:06] "POST /chat HTTP/1.1" 200 -
